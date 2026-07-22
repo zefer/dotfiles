@@ -9,6 +9,8 @@
 .ruby-gemset
 .vimrc
 .venv
-.claude/
+.claude/settings.local.json
+.claude/worktrees/
+.claude/projects/
 .agents/
 .codex/
